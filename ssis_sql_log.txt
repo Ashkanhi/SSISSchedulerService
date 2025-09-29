@@ -1,0 +1,13 @@
+2025-09-29 13:52:41,301 - INFO - ✅ Windows Service started.
+2025-09-29 13:52:41,303 - INFO - ⏰ Scheduled: daily at 13:53
+2025-09-29 13:53:11,304 - INFO - === 🕒 Starting scheduled job ===
+2025-09-29 13:53:11,344 - INFO - ✅ Connected to SQL Server.
+2025-09-29 13:53:11,365 - INFO - 📦 Execution ID: 75
+2025-09-29 13:53:11,366 - INFO - 📝 Logging level set to 1
+2025-09-29 13:53:11,386 - INFO - 🚀 Package 'Pkg_FillBaseInfo.dtsx' started.
+2025-09-29 13:53:11,386 - INFO - ⏳ Status: 5 — waiting...
+2025-09-29 13:53:21,389 - ERROR - ❌ Package execution failed.
+2025-09-29 13:53:21,391 - INFO - 🔌 Connection closed.
+2025-09-29 13:53:21,391 - ERROR - 💥 Job failed.
+2025-09-29 13:53:21,391 - INFO - === 🎯 Job finished ===
+2025-09-29 15:52:42,597 - INFO - 🛑 Windows Service stopped.
