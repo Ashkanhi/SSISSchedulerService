@@ -237,7 +237,7 @@ class SSISSchedulerService(win32serviceutil.ServiceFramework):
     # ویژگی‌های ضروری برای هر سرویس ویندوز
     _svc_name_ = "SSISSchedulerService"               # نام داخلی (بدون فاصله)
     _svc_display_name_ = "SSIS Package Scheduler"     # نام نمایشی در services.msc
-    _svc_description_ = "Runs SSIS packages on schedule using Python."
+    _svc_description_ = "Run Service For Fill WareHouse Table ."
 
     def __init__(self, args):
         win32serviceutil.ServiceFramework.__init__(self, args)
